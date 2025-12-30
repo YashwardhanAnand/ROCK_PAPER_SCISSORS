@@ -1,63 +1,106 @@
-# ROCK_PAPER_SCISSORS
-Come on... do we need an explanation for this?
-well i'm going to give it anyway
-Rock Paper Scissors Game
-A simple command-line implementation of the classic Rock Paper Scissors game in Python, featuring ASCII art visuals for each choice.
+import random
 
-🎮 How to Play
-Run the Python script
+rock = '''
+    _______
+---'   ____)
+      (_____)
+      (_____)
+      (____)
+---.__(___)
+'''
 
-When prompted, enter your choice:
+paper = '''
+    _______
+---'   ____)____
+          ______)
+          _______)
+         _______)
+---.__________)
+'''
 
-Type 0 for Rock
+scissors = '''
+    _______
+---'   ____)____
+          ______)
+       __________)
+      (____)
+---.__(___)
+'''
+choice1 = int(input("What do you choose? Type 0 for rock, 1 for Paper and 2 for scissors"))
 
-Type 1 for Paper
+computer=[0,1,2]
+graphic=[paper,rock,scissors]
+choice2= random.choice(computer)
 
-Type 2 for Scissors
+if (choice1 == 1 and choice2 == 0):
+    print("computer: "+rock )
+    print("player: "+paper)
+    print("YOU WIN!")
+elif (choice1 == 0 and choice2 == 2):
+    print("computer: "+scissors)
+    print("player: "+rock)
+    print("YOU WIN!")
+elif choice1== 2 and choice2== 1:
+    print("computer: "+paper )
+    print("player: "+scissors)
+    print("YOU WIN!")
+elif choice1==choice2:
+    print("computer :"+ graphic[choice2])
+    print("player :"+ graphic[choice2])
+    print("draw!")
 
-The computer will randomly select its choice
+else:
+    print("YOU LOSE!")give me read me file for this code
+import random
 
-The winner is determined based on standard rules:
+rock = '''
+    _______
+---'   ____)
+      (_____)
+      (_____)
+      (____)
+---.__(___)
+'''
 
-Rock beats Scissors
+paper = '''
+    _______
+---'   ____)____
+          ______)
+          _______)
+         _______)
+---.__________)
+'''
 
-Scissors beats Paper
+scissors = '''
+    _______
+---'   ____)____
+          ______)
+       __________)
+      (____)
+---.__(___)
+'''
+choice1 = int(input("What do you choose? Type 0 for rock, 1 for Paper and 2 for scissors"))
 
-Paper beats Rock
+computer=[0,1,2]
+graphic=[paper,rock,scissors]
+choice2= random.choice(computer)
 
-📋 Game Rules
-The game follows these rules:
+if (choice1 == 1 and choice2 == 0):
+    print("computer: "+rock )
+    print("player: "+paper)
+    print("YOU WIN!")
+elif (choice1 == 0 and choice2 == 2):
+    print("computer: "+scissors)
+    print("player: "+rock)
+    print("YOU WIN!")
+elif choice1== 2 and choice2== 1:
+    print("computer: "+paper )
+    print("player: "+scissors)
+    print("YOU WIN!")
+elif choice1==choice2:
+    print("computer :"+ graphic[choice2])
+    print("player :"+ graphic[choice2])
+    print("draw!")
 
-Rock crushes Scissors ✊ > ✌️
-
-Scissors cuts Paper ✌️ > ✋
-
-Paper covers Rock ✋ > ✊
-
-Matching choices result in a draw
-
-🖥️ How to Run
-Make sure you have Python installed (Python 3.x recommended)
-
-Save the script as rock_paper_scissors.py
-
-Open a terminal/command prompt
-
-Navigate to the directory containing the script
-
-Run the command:
-
-bash
-python rock_paper_scissors.py
-💻 Code Structure
-The script includes:
-
-ASCII art representations for Rock, Paper, and Scissors
-
-User input for player's choice
-
-Random computer choice selection
-
-Logic to determine the winner
-
-Visual display of both player's and computer's choices
+else:
+    print("YOU LOSE!")
